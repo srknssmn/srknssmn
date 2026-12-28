@@ -1,8 +1,8 @@
 ## Hi there, I am Serkan!👋
 
-### 🛡 **always learning.. Ethereum enthusiast **
+### 🛡 always learning.. Ethereum enthusiast
 
-[![Tweet](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/srknssmn)
+[![Tweet](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/0xsrkns)
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=srknssmn&" alt="srknssmn" /></p>
 
